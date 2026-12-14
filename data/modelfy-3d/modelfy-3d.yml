@@ -1,26 +1,25 @@
 name: Modelfy 3D
-description: Modelfy 3D is a browser AI image-to-3D and text-to-3D generator. Upload a photo or type a prompt to get textured, printable models (GLB, OBJ, STL, FBX). Freemium with a free tier.
+description: Modelfy 3D is a browser tool that turns photos or text prompts into textured 3D models, with GLB, OBJ, STL and FBX export.
 source_url: https://modelfy.art
 category: AI Design & 3D
 tags:
-  - 3D
-  - Freemium
   - Consumer
 featured: false
 markdown: |
   ## Overview
 
-  Turn text prompts and photos into clean, textured, 3D-printable models. Freemium with a free tier. Contact support@modelfy.art. Official site https://modelfy.art/ only.
+  Modelfy 3D generates 3D models from photos or a text prompt, for 3D printing, games and product work. New accounts get 5 one-time credits for standard quality without PBR textures; paid plans, advertised from $9.9 a month, add higher quality tiers and 4K PBR textures. A 3D viewer, a file converter and a 3D text tool run in the browser for free, without an account.
 
   ## Highlights
 
-  - Image to 3D
-  - Text to 3D
-  - Export GLB, OBJ, STL, FBX
-  - Optional PBR textures
+  - Image to 3D and text to 3D
+  - Export to GLB, OBJ, STL and FBX
+  - PBR textures on paid plans
+  - Free browser viewer and file converter
 
   ## Company facts
 
-  - **Website:** [modelfy.art](https://modelfy.art/)
+  - **Website:** [modelfy.art](https://modelfy.art)
+  - **Operator:** ZheLogic, LLC
   - **Sector:** AI Design & 3D
-updated_at: 2026-12-14 03:03
+updated_at: 2026-12-14 09:45
