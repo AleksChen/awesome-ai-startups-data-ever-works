@@ -1,5 +1,5 @@
 name: Vidmoat
-description: Vidmoat is a hosted AI video editor whose agent, Otto, edits your footage on a real, reviewable timeline from a plain-language brief.
+description: Vidmoat is a hosted AI video editor whose agent, Otto, edits footage on a real, reviewable timeline from a plain-language brief.
 source_url: https://vidmoat.com/
 category: AI Video
 tags:
@@ -21,6 +21,8 @@ markdown: |
   ## Company facts
 
   - **Website:** [vidmoat.com](https://vidmoat.com/)
+  - **Operator:** Buzz Innovations Ltd
   - **Sector:** AI Video
-  - **Headquarters:** United Kingdom (Buzz Innovations Ltd); founder based in Accra, Ghana
-updated_at: 2026-12-15 14:40
+  - **Headquarters:** United Kingdom
+  - **Founded:** 2026
+updated_at: 2026-12-17 10:00

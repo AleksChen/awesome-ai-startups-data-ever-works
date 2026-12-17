@@ -11,5 +11,7 @@ Users drop in footage and describe the video they want. The built-in agent, Otto
 ## Company facts
 
 - **Website:** [vidmoat.com](https://vidmoat.com/)
+- **Operator:** Buzz Innovations Ltd
 - **Sector:** AI Video
-- **Headquarters:** United Kingdom (Buzz Innovations Ltd); founder based in Accra, Ghana
+- **Headquarters:** United Kingdom
+- **Founded:** 2026
