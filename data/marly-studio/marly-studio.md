@@ -1,14 +1,13 @@
 ## Overview
 
-Marly Studio turns Twitch, Kick, and TikTok stream VODs into vertical 9:16 shorts. Paste a VOD link (or upload an MP4, MKV, or MOV) and an LLM scores the strongest moments, then the pipeline cuts and renders 1080x1920 clips at the source frame rate, up to 60fps, with captions and a small watermark on free exports.
-
-Guests get 4 hours per week of source video with no sign-up and no card; free exports carry a "made with marly.studio" watermark that paid plans remove. YouTube import is currently paused, so Twitch, Kick, TikTok, and file upload are the live input paths.
+Marly Studio turns long videos and stream VODs into vertical 9:16 shorts. Users upload a file (MP4, M4V, MOV, MKV or WebM) or import a public Twitch, Kick or TikTok VOD link, review the clips it picks, each with burned-in captions and a plain-language reason it was chosen, and download them as MP4s at up to 60fps. YouTube import is disabled for now.
 
 ## Highlights
 
-- LLM highlight finder over Twitch, Kick, and TikTok VODs plus MP4/MKV/MOV upload
-- Vertical 1080x1920 output at the source frame rate, up to 60fps
-- Free guest tier: 4 hours of video a week, no sign-up; paid plans remove the watermark
+- AI-picked vertical clips, each with the reason it was chosen
+- Burned-in captions, exports at up to 60fps
+- Guests can try it without an account: 3 jobs a week, up to 1 hour per source
+- Free plan with Google sign-in: 3 hours of source video a week; Plus $9, Pro $19 and Studio $49 a month remove the watermark
 
 ## Company facts
 
